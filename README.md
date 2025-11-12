@@ -1,16 +1,32 @@
-## Hi there 👋
+# Hi, I'm Wessam 👋
+**Full Stack .NET Developer** with hands-on experience building scalable and maintainable web applications.  
+I focus on writing clean, reliable code and delivering software that solves real business problems.
 
-<!--
-**Wessam-Mustafa/Wessam-Mustafa** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+### 💻 What I Work With
+- **Backend:** ASP.NET Core, .NET 6/7/8, Web API, Entity Framework Core, LINQ, Spring Boot (Java)
+- **Frontend:** Angular, TypeScript, JavaScript (ES6), Bootstrap, HTML, CSS
+- **Database:** SQL Server, T-SQL, Database Design & Optimization
+- **Principles:** OOP, Clean Code, Design Patterns, API Security (JWT)
+- **Tools:** Git, GitHub, Postman, Visual Studio, VS Code
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🚀 Featured Projects
+| Project | Description | Stack |
+|--------|-------------|-------|
+| **Spare Speed** | Vehicle maintenance & spare parts workflow system | ASP.NET Core, EF Core, SQL Server, JWT |
+| **E-Transportation** | Fleet reservation & trip scheduling platform | ASP.NET Core, EF Core, SQL Server |
+| **Klavis** | Procurement & tender workflow automation | Spring Boot, JPA, SQL, REST APIs |
+| **AgroGate** | Contract farming & harvest supply chain system | Spring Boot, JPA, SQL |
+
+> _More details are available in each project’s README._
+
+---
+
+### 📬 Get in Touch
+- **LinkedIn:** https://www.linkedin.com/in/wessam-mustafa98
+- **Email:** wessammustafa98@gmail.com
+
+Happy to connect, collaborate, or discuss technical ideas.
