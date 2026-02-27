@@ -1,6 +1,5 @@
 # Hi, I'm Wessam 👋
-**Full Stack .NET Developer** with hands-on experience building scalable and maintainable web applications.  
-I focus on writing clean, reliable code and delivering software that solves real business problems.
+**Software Engineer** with hands-on experience designing and developing scalable, maintainable web applications. I am committed to writing clean, reliable code and delivering high-quality software solutions that address real business challenges.
 
 ---
 
